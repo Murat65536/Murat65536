@@ -6,7 +6,7 @@ I just code when I got spare time (and sometimes even when I don't 🙃).
 <!--START_SECTION:wakatime-->
 
 ```cpp
-From: 29 May 2024 - To: 14 December 2026
+From: 29 May 2024 - To: 15 December 2026
 
 Total Time: 2,500 hrs 39 mins
 
