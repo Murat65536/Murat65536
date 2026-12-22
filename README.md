@@ -6,18 +6,18 @@ I just code when I got spare time (and sometimes even when I don't 🙃).
 <!--START_SECTION:wakatime-->
 
 ```cpp
-From: 29 May 2024 - To: 20 December 2026
+From: 29 May 2024 - To: 21 December 2026
 
-Total Time: 2,506 hrs 32 mins
+Total Time: 2,509 hrs 15 mins
 
-Java                       1,120 hrs 5 mins      ███████████░░░░░░░░░░░░░░   43.42 %
-C++                        239 hrs 12 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.27 %
-Python                     209 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.13 %
-C                          197 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 %
-Rust                       188 hrs 8 mins        █▓░░░░░░░░░░░░░░░░░░░░░░░   07.29 %
-Markdown                   81 hrs 55 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.18 %
-Other                      73 hrs 6 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.83 %
-TypeScript                 62 hrs 20 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.42 %
+Java                       1,120 hrs 5 mins      ███████████░░░░░░░░░░░░░░   43.35 %
+C++                        239 hrs 12 mins       ██▒░░░░░░░░░░░░░░░░░░░░░░   09.26 %
+Python                     209 hrs 49 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.12 %
+C                          197 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 %
+Rust                       189 hrs               █▓░░░░░░░░░░░░░░░░░░░░░░░   07.32 %
+Markdown                   82 hrs 32 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.19 %
+Other                      74 hrs 37 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.89 %
+TypeScript                 62 hrs 21 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.41 %
 AutoHotkey                 62 hrs 1 min          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.40 %
 JSON                       32 hrs 42 mins        ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.27 %
 ```
